@@ -1,0 +1,1681 @@
+[
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26W006",
+  "xoss_url": "https://xjltp.china-vo.org/kats26w006.html",
+  "otherids": "AT 2026alfu",
+  "date": "2026-11-30.59329",
+  "radec": "01 26 18.99 +12 36 15.4",
+  "host": "WISEA J012619.76+123614.3",
+  "mag": "19.41",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "",
+  "links": [],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26W005",
+  "xoss_url": "https://xjltp.china-vo.org/kats26w005.html",
+  "otherids": "AT 2026alde",
+  "date": "2026-11-29.66527",
+  "radec": "05 24 24.77 +06 39 30.5",
+  "host": "猎户座",
+  "mag": "18.62",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "",
+  "links": [],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26W004",
+  "xoss_url": "https://xjltp.china-vo.org/kats26w004.html",
+  "otherids": "AT 2026akfu",
+  "date": "2026-11-18.75535",
+  "radec": "05 51 20.25 +30 13 05.7",
+  "host": "御夫座",
+  "mag": "19.07",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026akfu"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26W003",
+  "xoss_url": "https://xjltp.china-vo.org/kats26w003.html",
+  "otherids": "AT 2026akcn",
+  "date": "2026-11-17.88800",
+  "radec": "06 11 45.41 +08 42 40.9",
+  "host": "WISEA J061145.35+084232.0",
+  "mag": "19.43",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026akcn"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XAbpxXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2026+WT",
+  "otherids": "2026 WT",
+  "date": "2026-11-17",
+  "radec": "",
+  "host": "",
+  "mag": "20.5",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "廖熙、张宓、袁仕鸿、王彬、孙国佑、周文杰、唐磊明、徐栋、高兴、刘行、蒋帅卿、付韶宇、贺临波、安杰、朱子佩、雷霖、李明涛、陈旭、阮建高、杨泽生、伊兹哈尔伊力江",
+  "references": "MPC 2026 WT",
+  "links": [
+   {
+    "label": "MPC 2026 WT",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2026+WT"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "VSSP J175516.61-293654.1",
+  "xoss_url": "https://xjltp.china-vo.org/vssp%20j175516.61-293654.1.html",
+  "otherids": "VSSP J175516.61-293654.1",
+  "date": "2026-11-17",
+  "radec": "17 55 16.61 -29 36 54.1",
+  "host": "人马座",
+  "mag": "18.9",
+  "class": "脉动变星",
+  "type": "蓝色大振幅脉动星 (BLAP)",
+  "discoverers": "伊兹哈尔伊力江、周文杰、李言蹊、唐磊明、王书铭、陈卓扬、罗华、赵经远、孙国佑、张宓、高兴 (星明天文台)",
+  "references": "VSX",
+  "links": [
+   {
+    "label": "VSX",
+    "url": "https://vsx.aavso.org/index.php?view=detail.top&oid=10876537"
+   }
+  ],
+  "remarks": "新变星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "NEXT26W001",
+  "xoss_url": "https://xjltp.china-vo.org/next26w001.html",
+  "otherids": "AT 2026akbi",
+  "date": "2026-11-16.98358",
+  "radec": "14 02 34.86 +54 19 25.3",
+  "host": "M101",
+  "mag": "19.92",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、伊兹哈尔伊力江、区耀樟、李华霖、李言蹊、麦梓阳、唐磊明、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026akbi"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26W001",
+  "xoss_url": "https://xjltp.china-vo.org/kats26w001.html",
+  "otherids": "AT 2026akbh",
+  "date": "2026-11-16.92907",
+  "radec": "07 17 36.24 +01 56 27.5",
+  "host": "Anonymous",
+  "mag": "19.21",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026akbh"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26W002",
+  "xoss_url": "https://xjltp.china-vo.org/kats26w002.html",
+  "otherids": "AT 2026akbj",
+  "date": "2026-11-16.90836",
+  "radec": "06 32 31.76 +06 15 38.6",
+  "host": "麒麟座",
+  "mag": "18.81",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "麦梓阳、徐建林、张宓、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026akbj"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26ac",
+  "xoss_url": "https://xjltp.china-vo.org/psp26ac.html",
+  "otherids": "SN 2026akbu",
+  "date": "2026-11-16.90784",
+  "radec": "05 08 32.32 +44 20 21.3",
+  "host": "PGC 16806",
+  "mag": "18.29",
+  "class": "超新星",
+  "type": "Ib型超新星 (SN Ib)",
+  "discoverers": "马士卓、李言蹊、张宓、区耀樟、李华霖、麦梓阳、唐磊明、伊兹哈尔伊力江、徐建林、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026akbu"
+   }
+  ],
+  "remarks": "PSP项目"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26V004",
+  "xoss_url": "https://xjltp.china-vo.org/kats26v004.html",
+  "otherids": "AT 2026ajye",
+  "date": "2026-11-08.93937",
+  "radec": "05 39 56.14 +09 13 07.6",
+  "host": "猎户座",
+  "mag": "18.67",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026ajye"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26V003",
+  "xoss_url": "https://xjltp.china-vo.org/kats26v003.html",
+  "otherids": "AT 2026aiux",
+  "date": "2026-11-08.58144",
+  "radec": "19 37 19.63 +12 57 12.7",
+  "host": "天鹰座",
+  "mag": "17.29",
+  "class": "矮新星",
+  "type": "矮新星 (UG)",
+  "discoverers": "麦梓阳、徐建林、张宓、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aiux"
+   },
+   {
+    "label": "VSX",
+    "url": "https://vsx.aavso.org/index.php?view=detail.top&oid=10876498"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26V002",
+  "xoss_url": "https://xjltp.china-vo.org/kats26v002.html",
+  "otherids": "AT 2026aiuw",
+  "date": "2026-11-08.57741",
+  "radec": "18 45 30.44 +08 34 57.9",
+  "host": "蛇夫座",
+  "mag": "14.89",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aiuw"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26ab",
+  "xoss_url": "https://xjltp.china-vo.org/psp26ab.html",
+  "otherids": "SN 2026aims",
+  "date": "2026-11-07.58370",
+  "radec": "20 39 14.79 +10 48 25.6",
+  "host": "UGC 11605",
+  "mag": "18.62",
+  "class": "超新星",
+  "type": "Ia型超新星 (SN Ia)",
+  "discoverers": "毕春朋、李言蹊、张宓、区耀樟、李华霖、麦梓阳、唐磊明、伊兹哈尔伊力江、徐建林、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aims"
+   }
+  ],
+  "remarks": "PSP项目"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26V001",
+  "xoss_url": "https://xjltp.china-vo.org/kats26v001.html",
+  "otherids": "AT 2026aimn",
+  "date": "2026-11-06.91389",
+  "radec": "04 53 12.12 +29 30 25.3",
+  "host": "御夫座",
+  "mag": "19.23",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "麦梓阳、徐建林、张宓、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aimn"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "NEXT26V001",
+  "xoss_url": "https://xjltp.china-vo.org/next26v001.html",
+  "otherids": "AT 2026aikp PNV J00422048+4120278",
+  "date": "2026-11-04.55862",
+  "radec": "00 42 20.48 +41 20 27.8",
+  "host": "M31",
+  "mag": "19.14",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "伊兹哈尔伊力江、区耀樟、张家硕、张宓、李华霖、李言蹊、麦梓阳、唐磊明、徐建林、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aikp"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XAavqXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2026+VH1",
+  "otherids": "2026 VH1",
+  "date": "2026-11-01",
+  "radec": "",
+  "host": "",
+  "mag": "20.5",
+  "class": "近地小行星",
+  "type": "阿登型近地小行星 (Near-Earth Object (Aten))",
+  "discoverers": "廖熙、张宓、孙国佑、袁仕鸿、阮建高、伊兹哈尔伊力江、周文杰、杨泽生、徐栋、高兴、刘行、蒋帅卿、付韶宇、贺临波、安杰、朱子佩、雷霖、李明涛、陈旭",
+  "references": "MPC 2026 VH1",
+  "links": [
+   {
+    "label": "MPC 2026 VH1",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2026+VH1"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26aa",
+  "xoss_url": "https://xjltp.china-vo.org/psp26aa.html",
+  "otherids": "AT 2026ahrc",
+  "date": "2026-10-31.76211",
+  "radec": "04 55 09.72 +69 57 26.3",
+  "host": "鹿豹座",
+  "mag": "18.02",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "唐磊、张宓、区耀樟、李华霖、麦梓阳、唐磊明、李言蹊、伊兹哈尔伊力江、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "",
+  "links": [],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26Z",
+  "xoss_url": "https://xjltp.china-vo.org/psp26z.html",
+  "otherids": "AT 2026afrh TCP J04573208+3015416",
+  "date": "2026-10-17.78180",
+  "radec": "04 57 32.08 +30 15 41.6",
+  "host": "御夫座",
+  "mag": "18.21",
+  "class": "活动星系核或激变变星",
+  "type": "活动星系核|激变变星 (AGN|CV)",
+  "discoverers": "区耀樟、伊兹哈尔伊力江、张家硕、张宓、李华霖、麦梓阳、唐磊明、李言蹊、徐建林、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026afrh"
+   },
+   {
+    "label": "VSX",
+    "url": "https://vsx.aavso.org/index.php?view=detail.top&oid=10876479"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26Y",
+  "xoss_url": "https://xjltp.china-vo.org/psp26y.html",
+  "otherids": "AT 2026afqe PNV J00433083+4126553",
+  "date": "2026-10-17.56513",
+  "radec": "00 43 30.83 +41 26 55.3",
+  "host": "M31",
+  "mag": "18.61",
+  "class": "新星",
+  "type": "经典新星 (Nova)",
+  "discoverers": "张宓、区耀樟、李华霖、麦梓阳、唐磊明、李言蹊、伊兹哈尔伊力江、徐建林、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026afqe"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "NEXT26T001",
+  "xoss_url": "https://xjltp.china-vo.org/next26t001.html",
+  "otherids": "AT 2026afoh PNV J09560079+6906152",
+  "date": "2026-10-14.92735",
+  "radec": "09 56 00.79 +69 06 15.2",
+  "host": "M81",
+  "mag": "19.38",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "麦梓阳、梁弘志、张宓、伊兹哈尔伊力江、区耀樟、徐建林、李华霖、唐磊明、李言蹊、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026afoh"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "AXAS26T001",
+  "xoss_url": "https://xjltp.china-vo.org/axas26t001.html",
+  "otherids": "AT 2026afln TCP J01060583+0951204",
+  "date": "2026-10-10.85427",
+  "radec": "01 06 05.83 +09 51 20.4",
+  "host": "双鱼座",
+  "mag": "14.54",
+  "class": "自转变星+耀星",
+  "type": "天龙BY型+耀星 (BY+UV)",
+  "discoverers": "唐磊明、孙国佑、张宓、周文杰、廖熙、杨泽生、徐建林、王彬、阮建高、赵经远、伊兹哈尔伊力江、高兴 (星明天文台)、徐栋、贺临波 (国家天文台)",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026afln"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10876457"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26T002",
+  "xoss_url": "https://xjltp.china-vo.org/kats26t002.html",
+  "otherids": "AT 2026afcy",
+  "date": "2026-10-10.62774",
+  "radec": "20 09 32.24 +01 56 40.9",
+  "host": "天鹰座",
+  "mag": "18.03",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "麦梓阳、徐建林、张宓、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026afcy"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26X",
+  "xoss_url": "https://xjltp.china-vo.org/psp26x.html",
+  "otherids": "TCP J00381501+4114472",
+  "date": "2026-10-08.59776",
+  "radec": "00 38 15.01 +41 14 47.2",
+  "host": "仙女座",
+  "mag": "17.72",
+  "class": "耀星",
+  "type": "鲸鱼UV型耀星 (UV)",
+  "discoverers": "区耀樟、伊兹哈尔伊力江、张家硕、张宓、徐建林、李华霖、麦梓阳、唐磊明、李言蹊、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "VSX",
+  "links": [
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10876454"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSPV 39",
+  "xoss_url": "https://xjltp.china-vo.org/pspv-38.html",
+  "otherids": "AT 2026aeob",
+  "date": "2026-10-04.70791",
+  "radec": "20 54 27.46 +44 47 45.4",
+  "host": "天鹅座",
+  "mag": "17.56",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "赵经远、张宓、区耀樟、李华霖、麦梓阳、唐磊明、李言蹊、伊兹哈尔伊力江、徐建林、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aeob"
+   }
+  ],
+  "remarks": "PSP项目"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26T001",
+  "xoss_url": "https://xjltp.china-vo.org/kats26t001.html",
+  "otherids": "AT 2026aehr",
+  "date": "2026-10-04.61990",
+  "radec": "18 24 33.02 +12 24 18.0",
+  "host": "武仙座",
+  "mag": "17.78",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、麦梓阳、张宓、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aehr"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26W",
+  "xoss_url": "https://xjltp.china-vo.org/psp26w.html",
+  "otherids": "AT 2026aefg TCP J22050206+2049012",
+  "date": "2026-10-03.57154",
+  "radec": "22 05 02.06 +20 49 01.2",
+  "host": "飞马座",
+  "mag": "17.13",
+  "class": "类星体",
+  "type": "类星体 (QSO:)",
+  "discoverers": "王嘉城、梁明辉、赵经远、张宓、区耀樟、李华霖、麦梓阳、唐磊明、李言蹊、伊兹哈尔伊力江、徐建林、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aefg"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10876439"
+   }
+  ],
+  "remarks": "PSP项目 类星体"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26S007",
+  "xoss_url": "https://xjltp.china-vo.org/kats26s007.html",
+  "otherids": "AT 2026adgn TCP J22034629-1107578",
+  "date": "2026-09-29.74382",
+  "radec": "22 03 46.29 -11 07 57.8",
+  "host": "天鹰座",
+  "mag": "14.51",
+  "class": "矮新星",
+  "type": "矮新星 (UG)",
+  "discoverers": "麦梓阳、徐建林、张宓、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026adgn"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10876066"
+   }
+  ],
+  "remarks": "矮新星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26V",
+  "xoss_url": "https://xjltp.china-vo.org/psp26v.html",
+  "otherids": "AT 2026adcx",
+  "date": "2026-09-27.95588",
+  "radec": "08 38 23.48 +70 03 07.7",
+  "host": "WISEA J083822.77+700306.8",
+  "mag": "17.18",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "伊兹哈尔伊力江、区耀樟、张家硕、张宓、徐建林、李华霖、麦梓阳、唐磊明、李言蹊、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026adcx"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26S006",
+  "xoss_url": "https://xjltp.china-vo.org/kats26s006.html",
+  "otherids": "AT 2026acrz",
+  "date": "2026-09-22.88661",
+  "radec": "01 26 09.55 -14 37 15.7",
+  "host": "WISEA J012609.36-143717.6",
+  "mag": "19.62",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026acrz"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26S005",
+  "xoss_url": "https://xjltp.china-vo.org/kats26s005.html",
+  "otherids": "AT 2026acry",
+  "date": "2026-09-22.81228",
+  "radec": "01 46 46.04 +12 51 36.4",
+  "host": "SDSS J014645.91+125138.7",
+  "mag": "19.21",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "张宓、徐建林、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026acry"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26U",
+  "xoss_url": "https://xjltp.china-vo.org/psp26u.html",
+  "otherids": "AT 2026acsi PNV J00421393+4116356",
+  "date": "2026-09-22.65966",
+  "radec": "00 42 13.93 +41 16 35.6",
+  "host": "M31",
+  "mag": "19.66",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "张宓、徐建林、区耀樟、李华霖、麦梓阳、唐磊明、伊兹哈尔伊力江、李言蹊、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026acsi"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26S003",
+  "xoss_url": "https://xjltp.china-vo.org/kats26s003.html",
+  "otherids": "AT 2026acjj",
+  "date": "2026-09-19.92145",
+  "radec": "08 45 06.96 +44 36 28.2",
+  "host": "MCG+08-16-027",
+  "mag": "18.55",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "麦梓阳、徐建林、张宓、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026acjj"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26S004",
+  "xoss_url": "https://xjltp.china-vo.org/kats26s004.html",
+  "otherids": "AT 2026acnd",
+  "date": "2026-09-18.82770",
+  "radec": "01 04 22.92 -10 28 35.9",
+  "host": "WISEA J010423.07-102836.4",
+  "mag": "19.71",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "张宓、徐建林、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026acnd"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26S002",
+  "xoss_url": "https://xjltp.china-vo.org/kats26s002.html",
+  "otherids": "AT 2026acgs",
+  "date": "2026-09-18.73603",
+  "radec": "19 56 12.60 +08 25 27.3",
+  "host": "天鹰座",
+  "mag": "16.14",
+  "class": "矮新星",
+  "type": "矮新星 (UG)",
+  "discoverers": "麦梓阳、徐建林、张宓、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026acgs"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10876053"
+   }
+  ],
+  "remarks": "矮新星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26S001",
+  "xoss_url": "https://xjltp.china-vo.org/kats26s001.html",
+  "otherids": "AT 2026abym",
+  "date": "2026-09-17.64755",
+  "radec": "17 49 54.85 +13 50 04.1",
+  "host": "WISEA J174954.85+135003.6",
+  "mag": "18.32",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "张宓、徐建林、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abym"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26R009",
+  "xoss_url": "https://xjltp.china-vo.org/kats26r009.html",
+  "otherids": "AT 2026abvh",
+  "date": "2026-09-15.92735",
+  "radec": "03 53 48.25 -03 20 02.4",
+  "host": "WISEA J035348.21-032002.9",
+  "mag": "19.19",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abvh"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26R008",
+  "xoss_url": "https://xjltp.china-vo.org/kats26r008.html",
+  "otherids": "SN 2026abvg",
+  "date": "2026-09-15.91271",
+  "radec": "02 59 14.77 +01 04 26.7",
+  "host": "SDSS J025914.81+010425.0",
+  "mag": "19.38",
+  "class": "超新星",
+  "type": "Ia型超新星 (SN Ia)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abvg"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26R010",
+  "xoss_url": "https://xjltp.china-vo.org/kats26r010.html",
+  "otherids": "AT 2026abvi",
+  "date": "2026-09-15.84279",
+  "radec": "01 45 57.71 -15 18 09.6",
+  "host": "WISEA J014557.71-151808.6",
+  "mag": "18.97",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abvi"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26R005",
+  "xoss_url": "https://xjltp.china-vo.org/kats26r005.html",
+  "otherids": "AT 2026abpd",
+  "date": "2026-09-13.73280",
+  "radec": "22 25 37.22 -18 02 04.0",
+  "host": "WISEA J222537.25-180203.7",
+  "mag": "19.38",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abpd"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26R004",
+  "xoss_url": "https://xjltp.china-vo.org/kats26r004.html",
+  "otherids": "AT 2026abod",
+  "date": "2026-09-13.63852",
+  "radec": "19 51 37.71 -06 03 30.6",
+  "host": "Aql",
+  "mag": "17.55",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abod"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26R003",
+  "xoss_url": "https://xjltp.china-vo.org/kats26r003.html",
+  "otherids": "AT 2026abmy",
+  "date": "2026-09-12.88890",
+  "radec": "01 40 54.25 +01 38 54.8",
+  "host": "鲸鱼座",
+  "mag": "19.67",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abmy"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26T",
+  "xoss_url": "https://xjltp.china-vo.org/psp26t.html",
+  "otherids": "AT 2026abmx",
+  "date": "2026-09-12.87762",
+  "radec": "03 23 26.13 +42 48 28.2",
+  "host": "英仙座",
+  "mag": "18.87",
+  "class": "矮新星",
+  "type": "矮新星（SS Cyg型） (UGSS)",
+  "discoverers": "伊兹哈尔伊力江、区耀樟、张家硕、周文杰、赵经远、张宓、李华霖、麦梓阳、唐磊明、李言蹊、徐建林、孙国佑、阮建高、高兴",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abmx"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10876035"
+   }
+  ],
+  "remarks": "PSP项目 矮新星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26R002",
+  "xoss_url": "https://xjltp.china-vo.org/kats26r002.html",
+  "otherids": "AT 2026abim",
+  "date": "2026-09-11.86318",
+  "radec": "05 40 12.22 +15 01 51.0",
+  "host": "猎户座",
+  "mag": "18.26",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abim"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26R006",
+  "xoss_url": "https://xjltp.china-vo.org/kats26r006.html",
+  "otherids": "AT 2026abpe",
+  "date": "2026-09-11.78407",
+  "radec": "22 43 04.68 -05 09 50.8",
+  "host": "WISEA J224304.69-050950.4",
+  "mag": "18.13",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "张宓、徐建林、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abpe"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26S",
+  "xoss_url": "https://xjltp.china-vo.org/psp26s.html",
+  "otherids": "AT 2026abeq PNV J00421276+4116284",
+  "date": "2026-09-10.91758",
+  "radec": "00 42 12.76 +41 16 28.4",
+  "host": "M31",
+  "mag": "18.67",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "张宓、徐建林、区耀樟、李华霖、麦梓阳、唐磊明、伊兹哈尔伊力江、李言蹊、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abeq"
+   }
+  ],
+  "remarks": "PSP项目"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26R001",
+  "xoss_url": "https://xjltp.china-vo.org/kats26r001.html",
+  "otherids": "AT 2026aber",
+  "date": "2026-09-10.83725",
+  "radec": "02 14 49.88 +23 48 28.2",
+  "host": "WISEA J021449.79+234828.1",
+  "mag": "18.63",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aber"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26R007",
+  "xoss_url": "https://xjltp.china-vo.org/kats26r007.html",
+  "otherids": "AT 2026abpj",
+  "date": "2026-09-10.83589",
+  "radec": "01 32 06.53 +21 37 06.1",
+  "host": "WISEA J013206.38+213708.1",
+  "mag": "18.41",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "张宓、徐建林、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abpj"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26R",
+  "xoss_url": "https://xjltp.china-vo.org/psp26r.html",
+  "otherids": "AT 2026aaac",
+  "date": "2026-08-29.92855",
+  "radec": "07 39 21.78 +34 24 43.4",
+  "host": "双子座",
+  "mag": "17.22",
+  "class": "矮新星",
+  "type": "矮新星 (UG)",
+  "discoverers": "徐建林、张宓、周文杰、区耀樟、伊兹哈尔伊力江、李华霖、麦梓阳、李言蹊、唐磊明、赵经远、孙国佑、阮建高、高兴",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aaac"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10876027"
+   }
+  ],
+  "remarks": "PSP项目 矮新星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26Q003",
+  "xoss_url": "https://xjltp.china-vo.org/kats26q003.html",
+  "otherids": "AT 2026zze",
+  "date": "2026-08-29.88491",
+  "radec": "07 32 58.81 +17 09 26.4",
+  "host": "双子座",
+  "mag": "16.64",
+  "class": "矮新星",
+  "type": "矮新星 (UG)",
+  "discoverers": "麦梓阳、徐建林、张宓、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026zze"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10876026"
+   }
+  ],
+  "remarks": "矮新星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26Q005",
+  "xoss_url": "https://xjltp.china-vo.org/kats26q005.html",
+  "otherids": "AT 2026abuf",
+  "date": "2026-08-29.68549",
+  "radec": "18 50 59.86 -06 03 59.9",
+  "host": "盾牌座",
+  "mag": "17.89",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026abuf"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26Q002",
+  "xoss_url": "https://xjltp.china-vo.org/kats26q002.html",
+  "otherids": "AT 2026zzd",
+  "date": "2026-08-29.65176",
+  "radec": "18 19 18.34 -14 03 42.5",
+  "host": "巨蛇座",
+  "mag": "17.71",
+  "class": "爆发变星",
+  "type": "豺狼EX型变星（不确定） (EXOR:)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026zzd"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10876042"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26Q",
+  "xoss_url": "https://xjltp.china-vo.org/psp26q.html",
+  "otherids": "SN 2026zwj",
+  "date": "2026-08-24.88038",
+  "radec": "02 09 26.85 +37 15 39.3",
+  "host": "UGC 1650",
+  "mag": "17.62",
+  "class": "超新星",
+  "type": "IIP型超新星 (SN IIP)",
+  "discoverers": "朱林波、区耀樟、伊兹哈尔伊力江、张家硕、张宓、李华霖、麦梓阳、李言蹊、唐磊明、徐建林、赵经远、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026zwj"
+   }
+  ],
+  "remarks": "PSP项目 超新星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26Q004",
+  "xoss_url": "https://xjltp.china-vo.org/kats26q004.html",
+  "otherids": "AT 2026aaeb",
+  "date": "2026-08-21.73268",
+  "radec": "20 21 13.03 -00 16 12.0",
+  "host": "WISE J202113.00-001611.5",
+  "mag": "19.02",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "张宓、徐建林、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026aaeb"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26P",
+  "xoss_url": "https://xjltp.china-vo.org/psp26p.html",
+  "otherids": "SN 2026zkk",
+  "date": "2026-08-18.89904",
+  "radec": "22 45 35.84 +38 33 43.3",
+  "host": "WISEA J224535.83+383343.1",
+  "mag": "17.23",
+  "class": "超新星",
+  "type": "Ia-91T-like型超新星 (SN Ia-91T-like)",
+  "discoverers": "区耀樟、伊兹哈尔伊力江、张家硕、赵经远、张宓、麦梓阳、李华霖、唐磊明、李言蹊、徐建林、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026zkk"
+   }
+  ],
+  "remarks": "PSP项目 超新星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26O",
+  "xoss_url": "https://xjltp.china-vo.org/psp26o.html",
+  "otherids": "AT 2026zgy",
+  "date": "2026-08-18.76498",
+  "radec": "20 03 13.30 +14 10 24.9",
+  "host": "天鹰座",
+  "mag": "18.32",
+  "class": "矮新星",
+  "type": "矮新星 (UG)",
+  "discoverers": "唐晓芬、赵经远、张宓、区耀樟、麦梓阳、李华霖、伊兹哈尔伊力江、唐磊明、李言蹊、徐建林、周文杰、孙国佑、阮建高、高兴",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026zgy"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10875987"
+   }
+  ],
+  "remarks": "PSP项目 矮新星"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "MZ26372",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2026+PG6",
+  "otherids": "2026 PG6",
+  "date": "2026-08-11.79938",
+  "radec": "",
+  "host": "",
+  "mag": "19.1",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "张宓、廖熙、孙国佑、伊兹哈尔伊力江、高兴",
+  "references": "MPC 2026 PG6",
+  "links": [
+   {
+    "label": "MPC 2026 PG6",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2026+PG6"
+   }
+  ],
+  "remarks": "近地小行星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26N",
+  "xoss_url": "https://xjltp.china-vo.org/psp26n.html",
+  "otherids": "AT 2026yoo",
+  "date": "2026-08-10.87282",
+  "radec": "02 26 32.49 +31 56 15.5",
+  "host": "三角座",
+  "mag": "17.82",
+  "class": "矮新星",
+  "type": "矮新星 (UG)",
+  "discoverers": "区耀樟、伊兹哈尔伊力江、张家硕、张宓、麦梓阳、李华霖、李言蹊、唐磊明、徐建林、周文杰、赵经远、孙国佑、阮建高、高兴",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026yoo"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10875983"
+   }
+  ],
+  "remarks": "PSP项目 矮新星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26M",
+  "xoss_url": "https://xjltp.china-vo.org/psp26m.html",
+  "otherids": "AT 2026uti PNV J00445643+4157416",
+  "date": "2026-07-13.80256",
+  "radec": "00 44 56.43 +41 57 41.6",
+  "host": "M31",
+  "mag": "17.98",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "张宓、徐建林、李华霖、麦梓阳、唐磊明、李言蹊、伊兹哈尔伊力江、周文杰、赵经远、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026uti"
+   }
+  ],
+  "remarks": "PSP项目"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS26N010",
+  "xoss_url": "https://xjltp.china-vo.org/kats26n010.html",
+  "otherids": "AT 2026adcw",
+  "date": "2026-07-10.70010",
+  "radec": "17 24 20.45 -17 51 02.9",
+  "host": "蛇夫座",
+  "mag": "18.79",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "张宓、徐建林、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026adcw"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26L",
+  "xoss_url": "https://xjltp.china-vo.org/psp26l.html",
+  "otherids": "AT 2026rej",
+  "date": "2026-07-01.85609",
+  "radec": "22 50 47.36 +10 44 06.8",
+  "host": "飞马座",
+  "mag": "17.08",
+  "class": "超新星+矮新星",
+  "type": "超新星|矮新星 (SN|UG)",
+  "discoverers": "区耀樟、张家硕、伊兹哈尔伊力江、张宓、李华霖、麦梓阳、唐磊明、李言蹊、徐建林、周文杰、赵经远、孙国佑、阮建高、高兴",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026rej"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=10875928"
+   }
+  ],
+  "remarks": "PSP项目 矮新星 VSX分类 超新星或矮新星"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26K",
+  "xoss_url": "https://xjltp.china-vo.org/psp26k.html",
+  "otherids": "AT 2026ojs",
+  "date": "2026-06-06.73117",
+  "radec": "18 43 15.26 -08 47 37.4",
+  "host": "盾牌座",
+  "mag": "17.82",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "麦梓阳、徐建林、张宓、区耀樟、李华霖、李言蹊、唐磊明、伊兹哈尔伊力江、周文杰、赵经远、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026ojs"
+   }
+  ],
+  "remarks": "PSP项目"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26J",
+  "xoss_url": "https://xjltp.china-vo.org/psp26j.html",
+  "otherids": "AT 2026nhw PNV J00430182+4118166",
+  "date": "2026-05-21.86510",
+  "radec": "00 43 01.82 +41 18 16.6",
+  "host": "M31",
+  "mag": "18.83",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、区耀樟、李华霖、麦梓阳、李言蹊、唐磊明、伊兹哈尔伊力江、周文杰、赵经远、孙国佑、阮建高、高兴",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026nhw"
+   }
+  ],
+  "remarks": "PSP项目"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP26I",
+  "xoss_url": "http://xjltp.china-vo.org/psp26i.html",
+  "otherids": "SN 2026fsf",
+  "date": "2026-03-15.86878",
+  "radec": "11 54 58.08 +69 19 29.4",
+  "host": "NGC 3961",
+  "mag": "17.46",
+  "class": "超新星",
+  "type": "II型超新星 (SN II)",
+  "discoverers": "区耀樟、张家硕、伊兹哈尔伊力江、张宓、徐建林、李华霖、麦梓阳、唐磊明、李言蹊、周文杰、赵经远、孙国佑、阮建高、高兴、PSP团队",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2026fsf"
+   }
+  ],
+  "remarks": "PSP项目 超新星"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA8nyXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+VY2",
+  "otherids": "2025 VY2",
+  "date": "2025-11-11.74072",
+  "radec": "",
+  "host": "",
+  "mag": "20.9",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "廖熙、张宓、杨泽生、伊兹哈尔伊力江、周文杰、徐栋、高兴、刘行、安杰、蒋帅卿、付韶宇、贺临波、朱子佩",
+  "references": "MPC 2025 VY2",
+  "links": [
+   {
+    "label": "MPC 2025 VY2",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+VY2"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA7rtXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UN11",
+  "otherids": "2025 UN11",
+  "date": "2025-10-29.82665",
+  "radec": "",
+  "host": "",
+  "mag": "21.5",
+  "class": "近地小行星",
+  "type": "阿波罗型近地小行星 (Near-Earth Object (Apollo))",
+  "discoverers": "廖熙、阮建高、张宓、孙国佑、杨泽生、伊兹哈尔伊力江、周文杰、唐磊明、王彬、徐栋、高兴、安杰、刘行、蒋帅卿、付韶宇、贺临波、朱子佩",
+  "references": "MPC 2025 UN11",
+  "links": [
+   {
+    "label": "MPC 2025 UN11",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UN11"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA7ruXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UE12",
+  "otherids": "2025 UE12",
+  "date": "2025-10-29.82665",
+  "radec": "",
+  "host": "",
+  "mag": "21.2",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "廖熙、阮建高、孙国佑、杨泽生、张宓、伊兹哈尔伊力江、周文杰、唐磊明、王彬、徐栋、高兴、安杰、刘行、蒋帅卿、付韶宇、贺临波、朱子佩",
+  "references": "MPC 2025 UE12",
+  "links": [
+   {
+    "label": "MPC 2025 UE12",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UE12"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA7rsXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UL11",
+  "otherids": "2025 UL11",
+  "date": "2025-10-29.75482",
+  "radec": "",
+  "host": "",
+  "mag": "21.5",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "廖熙、杨泽生、张宓、阮建高、伊兹哈尔伊力江、周文杰、唐磊明、王彬、孙国佑、徐栋、高兴、安杰、刘行、蒋帅卿、付韶宇、贺临波、朱子佩、赵经远",
+  "references": "MPC 2025 UL11",
+  "links": [
+   {
+    "label": "MPC 2025 UL11",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UL11"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA7niXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UP17",
+  "otherids": "2025 UP17",
+  "date": "2025-10-28.81059",
+  "radec": "",
+  "host": "",
+  "mag": "21.6",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "张宓、廖熙、杨泽生、阮建高、伊兹哈尔伊力江、周文杰、唐磊明、王彬、孙国佑、徐栋、高兴、安杰、刘行、蒋帅卿、付韶宇、贺临波、朱子佩",
+  "references": "MPC 2025 UP17",
+  "links": [
+   {
+    "label": "MPC 2025 UP17",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UP17"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA4tuXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UX5",
+  "otherids": "2025 UX5",
+  "date": "2025-10-21.80578",
+  "radec": "",
+  "host": "",
+  "mag": "21.4",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "廖熙、张宓、伊兹哈尔伊力江、周文杰、唐磊明、杨泽生、阮建高、王彬、孙国佑、徐栋、高兴、安杰、刘行、蒋帅卿、付韶宇、贺临波、朱子佩",
+  "references": "MPC 2025 UX5",
+  "links": [
+   {
+    "label": "MPC 2025 UX5",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UX5"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA4caXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UY5",
+  "otherids": "2025 UY5",
+  "date": "2025-10-19.92146",
+  "radec": "",
+  "host": "",
+  "mag": "20.8",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "廖熙、张宓、阮建高、唐磊明、孙国佑、伊兹哈尔伊力江、杨泽生、周文杰、王彬、徐栋、高兴、安杰、刘行、蒋帅卿、付韶宇、贺临波、朱子佩",
+  "references": "MPC 2025 UY5",
+  "links": [
+   {
+    "label": "MPC 2025 UY5",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UY5"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA4byXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UM6",
+  "otherids": "2025 UM6",
+  "date": "2025-10-19.70589",
+  "radec": "",
+  "host": "",
+  "mag": "21.7",
+  "class": "近地小行星",
+  "type": "阿波罗型近地小行星 (Near-Earth Object (Apollo))",
+  "discoverers": "廖熙、阮建高、唐磊明、孙国佑、张宓、杨泽生、周文杰、王彬、徐栋、高兴、安杰、刘行、蒋帅卿、付韶宇、贺临波、朱子佩、伊兹哈尔伊力江",
+  "references": "MPC 2025 UM6",
+  "links": [
+   {
+    "label": "MPC 2025 UM6",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+UM6"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA0xnXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+SJ16",
+  "otherids": "2025 SJ16",
+  "date": "2025-09-25.73007",
+  "radec": "",
+  "host": "",
+  "mag": "21.6",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "杨泽生、张宓、廖熙、阮建高、王彬、周文杰、孙国佑、伊兹哈尔伊力江、徐栋、高兴、刘行、安杰、蒋帅卿、付韶宇、贺临波、朱子佩、唐磊明",
+  "references": "MPC 2025 SJ16",
+  "links": [
+   {
+    "label": "MPC 2025 SJ16",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+SJ16"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA0elXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+SQ14",
+  "otherids": "2025 SQ14",
+  "date": "2025-09-21.69664",
+  "radec": "",
+  "host": "",
+  "mag": "21.7",
+  "class": "近地小行星",
+  "type": "阿登型近地小行星 (Near-Earth Object (Aten))",
+  "discoverers": "廖熙、张宓、杨泽生、王彬、唐磊明、周文杰、徐栋、高兴、安杰、蒋帅卿、付韶宇、贺临波、朱子佩、刘行、阮建高、伊兹哈尔伊力江",
+  "references": "MPC 2025 SQ14",
+  "links": [
+   {
+    "label": "MPC 2025 SQ14",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+SQ14"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA66uXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+QL17",
+  "otherids": "2025 QL17",
+  "date": "2025-08-28.61124",
+  "radec": "",
+  "host": "",
+  "mag": "21.6",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "廖熙、张宓、杨泽生、阮建高、伊兹哈尔伊力江、徐栋、高兴、蒋帅卿、付韶宇、贺临波、朱子佩、刘行、安杰、陈卓扬、唐磊明、周文杰、王彬",
+  "references": "MPC 2025 QL17",
+  "links": [
+   {
+    "label": "MPC 2025 QL17",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+QL17"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "近地小行星",
+  "xossid": "XA63oXA",
+  "xoss_url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+QZ12",
+  "otherids": "2025 QZ12",
+  "date": "2025-08-27.73581",
+  "radec": "",
+  "host": "",
+  "mag": "21.4",
+  "class": "近地小行星",
+  "type": "阿莫尔型近地小行星 (Near-Earth Object (Amor))",
+  "discoverers": "廖熙、张宓、杨泽生、徐栋、高兴、蒋帅卿、付韶宇、贺临波、朱子佩、刘行、安杰、伊兹哈尔伊力江、王彬、阮建高、孙国佑、唐磊明、周文杰、陈卓扬",
+  "references": "MPC 2025 QZ12",
+  "links": [
+   {
+    "label": "MPC 2025 QZ12",
+    "url": "https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+QZ12"
+   }
+  ],
+  "remarks": "近地小行星 合作项目"
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "KATS25M038",
+  "xoss_url": "https://xjltp.china-vo.org/kats25m038.html",
+  "otherids": "AT 2025ancx",
+  "date": "2025-06-20.76853",
+  "radec": "18 49 04.35 -11 09 30.4",
+  "host": "盾牌座",
+  "mag": "18.02",
+  "class": "未知类型",
+  "type": "未知类型 (Unknown)",
+  "discoverers": "徐建林、张宓、麦梓阳、孙国佑、阮建高、赵经远、周文杰、马勇、伊兹哈尔伊力江、Ye、陈卓扬 (星明天文台)、谭瀚杰 (查理大学天文研究所)、武广维 (南京天文爱好者协会)、高兴、艾力.伊、白春海、王勇 (新疆天文台)",
+  "references": "TNS",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2025ancx"
+   }
+  ],
+  "remarks": ""
+ },
+ {
+  "category": "暂现源/变星",
+  "xossid": "PSP21A",
+  "xoss_url": "http://xjltp.china-vo.org/PSP21A.html",
+  "otherids": "AT 2021rnn",
+  "date": "2021-06-30.85205",
+  "radec": "19 43 21.03 +43 20 55.1",
+  "host": "Cyg",
+  "mag": "15.4-19.4",
+  "class": "矮新星",
+  "type": "矮新星 (UG)",
+  "discoverers": "伊兹哈尔伊力江、张宓、高兴 (星明天文台)",
+  "references": "TNS VSX",
+  "links": [
+   {
+    "label": "TNS",
+    "url": "https://www.wis-tns.org/object/2021rnn"
+   },
+   {
+    "label": "VSX",
+    "url": "https://www.aavso.org/vsx/index.php?view=detail.top&oid=2224465"
+   }
+  ],
+  "remarks": "PSP项目 矮新星"
+ }
+]
