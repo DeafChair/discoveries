@@ -115,6 +115,21 @@
 | 2025-06-20 | [AT 2025ancx](https://www.wis-tns.org/object/2025ancx) | 未知类型 (Unknown) | 暂现源 | [KATS25M038](https://xjltp.china-vo.org/kats25m038.html) | [TNS](https://www.wis-tns.org/object/2025ancx) · [XOSS](https://xjltp.china-vo.org/kats25m038.html) |
 | 2021-06-30 | [AT 2021rnn](https://www.wis-tns.org/object/2021rnn) | 矮新星 (UG) | 变星 | [PSP21A](http://xjltp.china-vo.org/PSP21A.html) | [TNS](https://www.wis-tns.org/object/2021rnn) · [XOSS](http://xjltp.china-vo.org/PSP21A.html) · [VSX](https://www.aavso.org/vsx/index.php?view=detail.top&oid=2224465) |
 
+## 分类计数
+
+| 类别 | 数量 |
+| --- | ---: |
+| 超新星 | 7 |
+| 新星 | 1 |
+| 矮新星 | 9 |
+| 爆发变星 | 1 |
+| 耀星 / 自转变星 | 2 |
+| 脉动变星 | 1 |
+| 活动星系核 / 类星体 | 2 |
+| 未分类暂现源 | 40 |
+| 近地小行星 | 15 |
+| **合计** | **78** |
+
 ## 数据与档案
 
 | 文件 | 内容 |

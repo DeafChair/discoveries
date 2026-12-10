@@ -99,3 +99,18 @@ title: 发现档案
 | 2025-08-27 | [2025 QZ12](https://minorplanetcenter.net/db_search/show_object?object_id=2025+QZ12) | Amor 型 | 近地小行星 |  | 21.4 | XA63oXA | [MPC](https://minorplanetcenter.net/db_search/show_object?object_id=2025+QZ12) · [MPC 2025 QZ12](https://minorplanetcenter.net/db_search/show_object?utf8=%E2%9C%93&object_id=2025+QZ12) |
 | 2025-06-20 | [AT 2025ancx](https://www.wis-tns.org/object/2025ancx) | 未知类型 (Unknown) | 暂现源 | 18 49 04.35 -11 09 30.4 | 18.02 | [KATS25M038](https://xjltp.china-vo.org/kats25m038.html) | [TNS](https://www.wis-tns.org/object/2025ancx) · [XOSS](https://xjltp.china-vo.org/kats25m038.html) |
 | 2021-06-30 | [AT 2021rnn](https://www.wis-tns.org/object/2021rnn) | 矮新星 (UG) | 变星 | 19 43 21.03 +43 20 55.1 | 15.4-19.4 | [PSP21A](http://xjltp.china-vo.org/PSP21A.html) | [TNS](https://www.wis-tns.org/object/2021rnn) · [XOSS](http://xjltp.china-vo.org/PSP21A.html) · [VSX](https://www.aavso.org/vsx/index.php?view=detail.top&oid=2224465) |
+
+## 分类计数
+
+| 类别 | 数量 |
+| --- | ---: |
+| 超新星 | 7 |
+| 新星 | 1 |
+| 矮新星 | 9 |
+| 爆发变星 | 1 |
+| 耀星 / 自转变星 | 2 |
+| 脉动变星 | 1 |
+| 活动星系核 / 类星体 | 2 |
+| 未分类暂现源 | 40 |
+| 近地小行星 | 15 |
+| **合计** | **78** |
