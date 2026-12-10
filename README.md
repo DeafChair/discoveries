@@ -32,7 +32,8 @@
 
 按年份：2021 年 1、2025 年 13、2026 年 64。
 
-## 发现清单
+<details open>
+<summary><b>发现清单</b>（78 条，点击收起）</summary>
 
 | 发现日期 | 天体 | 类型 | 类别 | 星明编号 | 公开记录 |
 | --- | --- | --- | --- | --- | --- |
@@ -115,7 +116,10 @@
 | 2025-06-20 | [AT 2025ancx](https://www.wis-tns.org/object/2025ancx) | 未知类型 (Unknown) | 暂现源 | [KATS25M038](https://xjltp.china-vo.org/kats25m038.html) | [TNS](https://www.wis-tns.org/object/2025ancx) · [XOSS](https://xjltp.china-vo.org/kats25m038.html) |
 | 2021-06-30 | [AT 2021rnn](https://www.wis-tns.org/object/2021rnn) | 矮新星 (UG) | 变星 | [PSP21A](http://xjltp.china-vo.org/PSP21A.html) | [TNS](https://www.wis-tns.org/object/2021rnn) · [XOSS](http://xjltp.china-vo.org/PSP21A.html) · [VSX](https://www.aavso.org/vsx/index.php?view=detail.top&oid=2224465) |
 
-## 分类计数
+</details>
+
+<details open>
+<summary><b>分类计数</b>（点击收起）</summary>
 
 | 类别 | 数量 |
 | --- | ---: |
@@ -129,21 +133,27 @@
 | **矮新星** | **9** |
 | UG | 8 |
 | UGSS | 1 |
-| **新星 (Nova)** | **1** |
-| **爆发变星 (EXOR:)** | **1** |
+| **新星** | **1** |
+| Nova | 1 |
+| **爆发变星** | **1** |
+| EXOR: | 1 |
 | **耀星 / 自转变星** | **2** |
 | BY+UV | 1 |
 | UV | 1 |
-| **脉动变星 (BLAP)** | **1** |
+| **脉动变星** | **1** |
+| BLAP | 1 |
 | **活动星系核 / 类星体** | **2** |
 | AGN\|CV | 1 |
 | QSO: | 1 |
-| **未分类暂现源 (Unknown)** | **40** |
+| **未分类暂现源** | **40** |
+| Unknown | 40 |
 | **近地小行星** | **15** |
 | Amor 型 | 11 |
 | Apollo 型 | 2 |
 | Aten 型 | 2 |
 | **合计** | **78** |
+
+</details>
 
 ## 数据与档案
 
