@@ -6,6 +6,10 @@ title: 发现档案
 
 伊兹哈尔·伊力江（Ezhar Elijan）在星明天文台（XMO）上报页面中共同署名的目标。
 
+<p align="center">
+  <b>简体中文</b> · <a href="discoveries.en.md">English</a>
+</p>
+
 *最近更新：2026-12-10。数据来源：星明天文台（XMO）本地归档，同步 2026-12-05。*
 
 ## 汇总

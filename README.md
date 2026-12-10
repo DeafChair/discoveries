@@ -14,6 +14,10 @@
   伊兹哈尔·伊力江 · Ezhar Elijan
 </p>
 
+<p align="center">
+  <b>简体中文</b> · <a href="README.en.md">English</a>
+</p>
+
 ---
 
 这里收录我在星明天文台（XMO）上报页面中共同署名的目标：超新星、新星、矮新星、耀星、
